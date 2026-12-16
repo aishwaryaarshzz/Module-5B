@@ -18,8 +18,11 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
-Add code here
+<img width="470" height="450" alt="Screenshot 2026-12-16 220519" src="https://github.com/user-attachments/assets/aad90cfd-466f-4a24-adff-4c691460cebb" />
+
 
 ## Output
+<img width="325" height="171" alt="Screenshot 2026-12-16 220551" src="https://github.com/user-attachments/assets/8cf3b486-4826-496b-9b2e-c3adbda63221" />
 
 ## Result
+Successfullly wrote a Python program using Pandas to join two DataFrames along rows (row-wise concatenation) and assign all data to a new DataFrame.
